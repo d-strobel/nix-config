@@ -77,6 +77,7 @@ in {
       proton-vpn
       engrampa
       bruno
+      spotifast
 
       # CLI tools
       ffmpeg
