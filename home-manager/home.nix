@@ -44,13 +44,13 @@ in {
       # Custom derivations
       devsy
       microsandbox
+
     ]
     ++ (with pkgs; [
       # Terminal
       ghostty
-      foot
+      herdr-desktop
       tmux
-      herdr
       zoxide
       fzf
       direnv
