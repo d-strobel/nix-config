@@ -33,6 +33,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
+    # Faster direnv
     direnv-instant = {
       url = "github:Mic92/direnv-instant";
       inputs.nixpkgs.follows = "nixpkgs";
