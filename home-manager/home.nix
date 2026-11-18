@@ -79,6 +79,10 @@ in {
       bruno
       spotifast
 
+      # Voice to text
+      handy
+      wtype
+
       # CLI tools
       ffmpeg
       ripgrep

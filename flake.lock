@@ -178,10 +178,10 @@
     "nix-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1791755208,
-        "narHash": "sha256-388sv05PGcERNltuFZRTch7QcaL3V828MnvgREJ7rTQ=",
+        "lastModified": 1794915609,
+        "narHash": "sha256-XKDtnx7wth4mQxNH2RLc7S7KslkQH+6yc5Q5TbNvGbw=",
         "ref": "main",
-        "rev": "2f2cbd680a167b9915ff5d346da79da29165ab6e",
+        "rev": "a9e8713cd57125018dffececdd6f60b20b0b29ce",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/d-strobel/nix-secrets.git"
