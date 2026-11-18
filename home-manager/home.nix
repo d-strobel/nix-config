@@ -91,6 +91,7 @@ in {
       imv
       jq
       p7zip
+      pi-coding-agent
 
       # Screenshot tools
       grim
