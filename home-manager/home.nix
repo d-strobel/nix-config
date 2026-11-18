@@ -167,6 +167,7 @@ in {
     ".config/fish/themes".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/fish/themes";
     ".config/tmux".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/tmux";
     ".config/herdr/config.toml".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/herdr/config.toml";
+    ".config/herdr-app".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/herdr-app";
     ".config/git".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/git";
     ".config/btop".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/btop";
     ".config/fuzzel".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesPath}/dot_config/fuzzel";
