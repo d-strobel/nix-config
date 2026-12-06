@@ -49,7 +49,6 @@ in {
     ++ (with pkgs; [
       # Terminal
       ghostty
-      herdr-desktop
       tmux
       zoxide
       fzf

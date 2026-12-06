@@ -7,11 +7,11 @@
 }:
 stdenv.mkDerivation rec {
   pname = "microsandbox";
-  version = "0.7.7";
+  version = "0.8.2";
 
   src = fetchurl {
     url = "https://github.com/superradcompany/microsandbox/releases/download/v${version}/microsandbox-linux-x86_64.tar.gz";
-    sha256 = "sha256-s8xKXj9S392Tim9nrEqalZ3f4wS6tW3klkBEuGE/Abs=";
+    sha256 = "sha256-WBZyyomB4qVzLfCyFftUDvfV1NcI18m8+2UKtBO9aDY=";
   };
 
   sourceRoot = ".";
