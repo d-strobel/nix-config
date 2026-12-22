@@ -338,6 +338,7 @@ in {
       enable = true;
       allowedTCPPorts = [
         53317 # localsend
+        8080  # web
       ];
     };
   };
