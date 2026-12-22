@@ -89,6 +89,9 @@ in {
     lxqt.lxqt-policykit
     libnotify
 
+    # Container
+    podman-compose
+
     # VM-Management
     dive
     virt-manager
